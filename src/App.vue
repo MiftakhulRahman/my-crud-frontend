@@ -16,7 +16,7 @@
           <table class="table table-hover align-middle mb-0 custom-table">
             <thead class="table-light">
               <tr>
-                <th class="py-3 px-4 text-secondary fw-semibold border-bottom-0" style="width: 80px;">ID</th>
+                <th class="py-3 px-4 text-secondary fw-semibold border-bottom-0" style="width: 80px;">No</th>
                 <th class="py-3 px-4 text-secondary fw-semibold border-bottom-0">Judul Buku</th>
                 <th class="py-3 px-4 text-secondary fw-semibold border-bottom-0">Penulis</th>
                 <th class="py-3 px-4 text-secondary fw-semibold border-bottom-0" style="width: 120px;">Tahun</th>
@@ -32,8 +32,8 @@
                   </div>
                 </td>
               </tr>
-              <tr v-for="book in books" :key="book.id">
-                <td class="px-4 py-3 border-light text-muted">#{{ book.id }}</td>
+              <tr v-for="(book, index) in books" :key="book.id">
+                <td class="px-4 py-3 border-light text-muted text-center">{{ index + 1 }}</td>
                 <td class="px-4 py-3 border-light fw-medium text-dark">{{ book.title }}</td>
                 <td class="px-4 py-3 border-light text-muted">{{ book.author }}</td>
                 <td class="px-4 py-3 border-light text-muted">{{ book.year }}</td>
