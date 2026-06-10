@@ -1,5 +1,55 @@
-/* Custom styles can go here. Replaced old styles to ensure Bootstrap compatibility. */
+:root {
+  --primary-color: #41B883;
+  --primary-hover: #369c6f;
+  --dark-color: #34495E;
+}
+
 body {
   background-color: #f8f9fa;
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+}
+
+/* Override Bootstrap Primary Color */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+  color: #fff !important;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+}
+
+/* Override Bootstrap Dark Color */
+.text-dark {
+  color: var(--dark-color) !important;
+}
+
+.bg-dark {
+  background-color: var(--dark-color) !important;
+}
+
+.btn-dark {
+  background-color: var(--dark-color) !important;
+  border-color: var(--dark-color) !important;
 }

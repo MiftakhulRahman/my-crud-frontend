@@ -140,7 +140,7 @@ async function fetchBooks(): Promise<void> {
         icon: 'error',
         title: 'Oops...',
         text: 'Gagal memuat data buku!',
-        confirmButtonColor: '#0d6efd',
+        confirmButtonColor: '#41B883',
       })
     }
   }
@@ -198,7 +198,7 @@ async function handleSubmit(): Promise<void> {
         icon: 'error',
         title: 'Gagal Menyimpan',
         text: 'Terjadi kesalahan saat menyimpan data buku.',
-        confirmButtonColor: '#0d6efd',
+        confirmButtonColor: '#41B883',
       })
     }
   }
@@ -214,8 +214,8 @@ async function deleteBook(id: number): Promise<void> {
     icon: 'warning',
     showCancelButton: true,
     confirmButtonColor: '#dc3545',
-    cancelButtonColor: '#f8f9fa',
-    cancelButtonClasses: 'text-dark border border-secondary text-secondary',
+    cancelButtonColor: '#34495E',
+    cancelButtonClasses: 'text-white border-0',
     confirmButtonText: 'Ya, Hapus!',
     cancelButtonText: 'Batal',
     reverseButtons: true
@@ -237,7 +237,7 @@ async function deleteBook(id: number): Promise<void> {
         icon: 'error',
         title: 'Oops...',
         text: 'Gagal menghapus buku.',
-        confirmButtonColor: '#0d6efd',
+        confirmButtonColor: '#41B883',
       })
     }
   }
